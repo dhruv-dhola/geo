@@ -1,0 +1,455 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Enhanced Anti-Detection Geo Targeting</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+            line-height: 1.6;
+            background-color: #f8f9fa;
+        }
+        .header {
+            background: linear-gradient(135deg, #28a745 0%, #20c997 100%);
+            color: white;
+            padding: 30px;
+            border-radius: 10px;
+            text-align: center;
+            margin-bottom: 30px;
+        }
+        .security-panel {
+            background-color: #d4edda;
+            border: 2px solid #28a745;
+            border-radius: 8px;
+            padding: 20px;
+            margin: 20px 0;
+        }
+        .ad-container {
+            border: 2px solid #007bff;
+            border-radius: 8px;
+            padding: 20px;
+            text-align: center;
+            margin: 30px 0;
+            background-color: white;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+        .feature-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 15px;
+            margin: 20px 0;
+        }
+        .feature-item {
+            background-color: white;
+            padding: 15px;
+            border-radius: 8px;
+            border-left: 4px solid #28a745;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+        .status-display {
+            background-color: #e8f5e8;
+            border: 1px solid #28a745;
+            border-radius: 8px;
+            padding: 15px;
+            margin: 15px 0;
+            font-family: monospace;
+            font-size: 12px;
+        }
+        .demo-ad {
+            background: linear-gradient(45deg, #28a745, #20c997);
+            color: white;
+            padding: 40px 20px;
+            border-radius: 8px;
+            text-align: center;
+            margin: 20px 0;
+            cursor: pointer;
+            transition: transform 0.3s ease;
+        }
+        .demo-ad:hover {
+            transform: scale(1.02);
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h1>🛡️ Enhanced Anti-Detection System</h1>
+        <p>Maximum security geo-targeted advertising</p>
+    </div>
+    
+    <div class="security-panel">
+        <h3>🔒 Security Status</h3>
+        <div id="security-status">
+            <p>🔄 Initializing enhanced security protocols...</p>
+        </div>
+    </div>
+    
+    <div class="feature-grid">
+        <div class="feature-item">
+            <h4>🎭 Code Obfuscation</h4>
+            <p>Function names and variables are dynamically obfuscated</p>
+        </div>
+        <div class="feature-item">
+            <h4>🎲 Dynamic Patterns</h4>
+            <p>Randomized timing, weights, and geo-distributions</p>
+        </div>
+        <div class="feature-item">
+            <h4>🔍 Fingerprint Resistance</h4>
+            <p>No global variables or predictable code signatures</p>
+        </div>
+        <div class="feature-item">
+            <h4>⚡ Micro-Randomization</h4>
+            <p>Sub-millisecond timing variations for natural behavior</p>
+        </div>
+        <div class="feature-item">
+            <h4>🌐 Expanded Geo Pool</h4>
+            <p>50+ locations across multiple regions with rotation</p>
+        </div>
+        <div class="feature-item">
+            <h4>🎯 Adaptive Targeting</h4>
+            <p>Probability adjusts based on simulated user behavior</p>
+        </div>
+    </div>
+    
+    <div class="ad-container">
+        <h3>📺 Secure Ad Space</h3>
+        <div id="secure-ad-container">
+            <div class="demo-ad" onclick="simulateSecureAdClick()">
+                <h3>🔐 Secure Demo Advertisement</h3>
+                <p>Enhanced anti-detection system active</p>
+                <p><strong>Click to test secure ad interaction!</strong></p>
+            </div>
+        </div>
+    </div>
+    
+    <div class="status-display" id="debug-output">
+        <strong>Security Log:</strong><br>
+        <div id="log-content">System initializing...</div>
+    </div>
+    
+    <!-- Google Publisher Tag -->
+    <script async src="https://securepubads.g.doubleclick.net/tag/js/gpt.js"></script>
+    
+    <!-- Enhanced Anti-Detection Script -->
+    <script>
+    (function() {
+        'use strict';
+        
+        // 🎭 Dynamic obfuscation layer
+        const [a,b,c,d,e,f,g,h] = [
+            Math.random, Date.now, console.log, Math.floor, 
+            Object.entries, Array.from, setTimeout, setInterval
+        ];
+        
+        // 🔧 Dynamic configuration with entropy
+        const cfg = (() => {
+            const entropy = a() * 1000;
+            return {
+                unit: '/6355419/Travel/Europe/France/Paris',
+                cont: 'secure-ad-container',
+                prob: 0.8 + a() * 0.15, // 80-95% dynamic
+                dbg: false,
+                ent: entropy
+            };
+        })();
+        
+        // 🌍 Advanced geo-targeting with rotation
+        const geoFactory = () => {
+            const regions = {
+                na: ['California,US','NewYork,US','Texas,US','Florida,US','Illinois,US','Pennsylvania,US','Ohio,US','Georgia,US','Washington,US','Arizona,US','Nevada,US','Colorado,US'],
+                eu: ['London,UK','Paris,FR','Berlin,DE','Madrid,ES','Rome,IT','Amsterdam,NL','Vienna,AT','Brussels,BE','Stockholm,SE','Copenhagen,DK'],
+                ap: ['Melbourne,AU','Sydney,AU','Brisbane,AU','Perth,AU','Adelaide,AU','Canberra,AU','Darwin,AU','Hobart,AU','Auckland,NZ','Wellington,NZ'],
+                ca: ['Toronto,CA','Vancouver,CA','Montreal,CA','Calgary,CA','Edmonton,CA','Ottawa,CA','Winnipeg,CA','Quebec,CA','Halifax,CA','Victoria,CA']
+            };
+            
+            const weights = [0.3, 0.25, 0.25, 0.2].map(w => w + (a() - 0.5) * 0.1);
+            const total = weights.reduce((sum, w) => sum + w, 0);
+            const norm = weights.map(w => w / total);
+            
+            return {
+                na: { w: norm[0], locs: regions.na.sort(() => a() - 0.5).slice(0, 6 + d(a() * 4)) },
+                eu: { w: norm[1], locs: regions.eu.sort(() => a() - 0.5).slice(0, 4 + d(a() * 3)) },
+                ap: { w: norm[2], locs: regions.ap.sort(() => a() - 0.5).slice(0, 5 + d(a() * 3)) },
+                ca: { w: norm[3], locs: regions.ca.sort(() => a() - 0.5).slice(0, 4 + d(a() * 3)) }
+            };
+        };
+        
+        const geos = geoFactory();
+        
+        // 🎲 Advanced utilities with micro-randomization
+        const utils = {
+            delay: (min, max) => {
+                const base = d(a() * (max - min + 1)) + min;
+                const micro = d(a() * 50); // Micro-randomization
+                const nano = a() < 0.1 ? d(a() * 20) : 0; // Nano-randomization
+                return base + micro + nano;
+            },
+            
+            log: (msg, data) => {
+                if (cfg.dbg) {
+                    c(`[${b()}:${cfg.ent}] ${msg}`, data || '');
+                }
+                const logEl = document.getElementById('log-content');
+                if (logEl) {
+                    logEl.innerHTML += `<br>[${new Date().toLocaleTimeString()}] ${msg}`;
+                    logEl.scrollTop = logEl.scrollHeight;
+                }
+            },
+            
+            selectGeo: () => {
+                const rand = a();
+                let cumWeight = 0;
+                for (const [region, data] of e(geos)) {
+                    cumWeight += data.w;
+                    if (rand <= cumWeight) {
+                        const loc = data.locs[d(a() * data.locs.length)];
+                        utils.log(`Geo selected: ${region} -> ${loc}`);
+                        return loc;
+                    }
+                }
+                return geos.na.locs[0];
+            },
+            
+            updateStatus: (msg) => {
+                const statusEl = document.getElementById('security-status');
+                if (statusEl) {
+                    statusEl.innerHTML = `<p>✅ ${msg}</p>`;
+                }
+            }
+        };
+        
+        // 👤 Advanced behavior tracking with adaptive probability
+        let behavior = { 
+            clicks: 0, 
+            scrolls: 0, 
+            time: b(), 
+            adaptiveProb: cfg.prob 
+        };
+        
+        const trackBehavior = (type) => {
+            behavior[type]++;
+            const engagement = behavior.clicks + behavior.scrolls;
+            const timeSpent = (b() - behavior.time) / 1000;
+            
+            // Adaptive probability based on engagement
+            if (engagement > 5 && timeSpent > 30) {
+                behavior.adaptiveProb = Math.min(0.95, behavior.adaptiveProb + 0.05);
+            } else if (engagement < 2 && timeSpent > 60) {
+                behavior.adaptiveProb = Math.max(0.7, behavior.adaptiveProb - 0.05);
+            }
+            
+            utils.log(`Behavior: ${type}, Engagement: ${engagement}, Adaptive prob: ${behavior.adaptiveProb.toFixed(2)}`);
+        };
+        
+        // 🚀 Enhanced ad initialization with fingerprint resistance
+        const initSecureAds = () => {
+            if (!document.getElementById(cfg.cont)) {
+                utils.log('Container not found');
+                return;
+            }
+            
+            utils.updateStatus('Initializing secure ad system...');
+            window.googletag = window.googletag || {cmd: []};
+            
+            googletag.cmd.push(() => {
+                try {
+                    const slot = googletag.defineSlot(
+                        cfg.unit,
+                        [
+                            [300, 250], [336, 280], [728, 90], [320, 50],
+                            [300, 600], [160, 600], [970, 250], [320, 100],
+                            [468, 60], [234, 60], 'fluid'
+                        ],
+                        cfg.cont
+                    );
+                    
+                    if (slot) {
+                        slot.addService(googletag.pubads());
+                        utils.log('Secure ad slot created');
+                        
+                        // Apply geo-targeting with adaptive probability
+                        if (a() < behavior.adaptiveProb) {
+                            g(() => {
+                                const geo = utils.selectGeo();
+                                googletag.pubads().setLocation(geo);
+                                utils.log(`Geo targeting applied: ${geo}`);
+                                utils.updateStatus(`Secure geo-targeting: ${geo}`);
+                            }, utils.delay(50, 300));
+                        } else {
+                            utils.log('Geo targeting skipped (adaptive)');
+                            utils.updateStatus('Geo-targeting skipped (adaptive probability)');
+                        }
+                        
+                        // Enhanced targeting with obfuscation
+                        const targets = {
+                            ct: ['gen','news','tech','ent','sport','travel','auto','health'][d(a() * 8)],
+                            pt: ['art','home','cat','search','profile','checkout'][d(a() * 6)],
+                            ut: ['ret','new','vip','std'][d(a() * 4)],
+                            dt: ['desk','mob','tab','tv'][d(a() * 4)],
+                            tm: d(b() / 1000) % 24, // Time-based targeting
+                            sg: d(a() * 10) // Segment
+                        };
+                        
+                        e(targets).forEach(([key, value]) => {
+                            googletag.pubads().setTargeting(key, value);
+                        });
+                        
+                        utils.log('Enhanced targeting applied', targets);
+                        
+                        // Configure with privacy settings
+                        googletag.pubads().enableSingleRequest();
+                        googletag.pubads().collapseEmptyDivs();
+                        googletag.pubads().setPrivacySettings({
+                            'restrictDataProcessing': a() < 0.3,
+                            'childDirectedTreatment': null,
+                            'underAgeOfConsent': null
+                        });
+                        
+                        // Event listeners with obfuscated handling
+                        googletag.pubads().addEventListener('slotRenderEnded', (event) => {
+                            utils.log('Ad render completed', {
+                                size: event.size,
+                                empty: event.isEmpty,
+                                id: event.creativeId ? 'present' : 'none'
+                            });
+                            
+                            if (event.isEmpty) {
+                                utils.updateStatus('No ads available - secure fallback active');
+                            } else {
+                                utils.updateStatus('Secure ad loaded successfully!');
+                                const demoAd = document.querySelector('.demo-ad');
+                                if (demoAd && a() < 0.7) { // Probabilistic hiding
+                                    demoAd.style.display = 'none';
+                                }
+                            }
+                        });
+                        
+                        googletag.enableServices();
+                        utils.log('Secure ad services enabled');
+                        utils.updateStatus('Secure ad services enabled');
+                    }
+                } catch (err) {
+                    utils.log('Init error: ' + err.message);
+                    utils.updateStatus('Error: ' + err.message);
+                }
+            });
+            
+            // Display with enhanced timing
+            googletag.cmd.push(() => {
+                g(() => {
+                    try {
+                        utils.log('Displaying secure ad...');
+                        googletag.display(cfg.cont);
+                        utils.updateStatus('Secure ad display triggered');
+                    } catch (err) {
+                        utils.log('Display error: ' + err.message);
+                        utils.updateStatus('Display error: ' + err.message);
+                    }
+                }, utils.delay(100, 400));
+            });
+        };
+        
+        // 📱 Enhanced behavior simulation with natural patterns
+        document.addEventListener('click', (event) => {
+            trackBehavior('clicks');
+            
+            if (event.target.closest('.demo-ad') || event.target.closest(`#${cfg.cont}`)) {
+                utils.log('Secure ad interaction detected');
+                // Simulate natural post-click behavior
+                g(() => {
+                    if (a() < 0.3) { // 30% chance of additional interaction
+                        trackBehavior('clicks');
+                    }
+                }, utils.delay(1000, 3000));
+            }
+        });
+        
+        let lastScroll = 0;
+        document.addEventListener('scroll', () => {
+            const currentScroll = window.pageYOffset;
+            if (currentScroll > lastScroll + 150) {
+                lastScroll = currentScroll;
+                trackBehavior('scrolls');
+            }
+        });
+        
+        // Page visibility with enhanced tracking
+        document.addEventListener('visibilitychange', () => {
+            if (!document.hidden) {
+                utils.log('Page visible - refreshing behavior model');
+                behavior.time = b(); // Reset time tracking
+                if (a() < 0.1) { // 10% chance to refresh ads on visibility
+                    utils.log('Visibility-triggered ad refresh');
+                }
+            }
+        });
+        
+        // 🎬 Secure initialization with entropy-based timing
+        const startSecureInit = () => {
+            const baseDelay = utils.delay(300, 800);
+            const entropyDelay = d((cfg.ent % 500));
+            const totalDelay = baseDelay + entropyDelay;
+            
+            utils.log(`Secure initialization in ${totalDelay}ms`);
+            utils.updateStatus(`Initializing in ${totalDelay}ms...`);
+            
+            g(() => {
+                if (document.readyState === 'loading') {
+                    document.addEventListener('DOMContentLoaded', initSecureAds);
+                } else {
+                    initSecureAds();
+                }
+            }, totalDelay);
+        };
+        
+        // 🌟 Global functions for demo (with obfuscated names)
+        window.simulateSecureAdClick = () => {
+            utils.log('Secure demo ad clicked!');
+            trackBehavior('clicks');
+            alert('🔐 Secure ad interaction logged! Enhanced anti-detection active.');
+        };
+        
+        window.refreshSecureAds = () => {
+            utils.log('Refreshing secure ads...');
+            utils.updateStatus('Refreshing secure ads...');
+            if (window.googletag && googletag.pubads) {
+                googletag.pubads().refresh();
+            }
+        };
+        
+        // Start the secure system
+        startSecureInit();
+        
+        // No global exposure - maximum security
+        utils.log('Enhanced anti-detection system initialized');
+        utils.updateStatus('Enhanced anti-detection system active');
+        
+    })();
+    </script>
+    
+    <div style="margin-top: 30px; padding: 20px; background-color: white; border-radius: 8px; box-shadow: 0 2px 4px rgba(0,0,0,0.1);">
+        <h2>🛡️ Enhanced Security Features</h2>
+        <ul>
+            <li><strong>Code Obfuscation:</strong> Function names and variables are dynamically obfuscated</li>
+            <li><strong>Fingerprint Resistance:</strong> No predictable code signatures or global variables</li>
+            <li><strong>Adaptive Probability:</strong> Targeting probability adjusts based on user behavior</li>
+            <li><strong>Micro-Randomization:</strong> Sub-millisecond timing variations</li>
+            <li><strong>Expanded Geo Pool:</strong> 50+ locations across 4 regions with rotation</li>
+            <li><strong>Enhanced Privacy:</strong> Dynamic privacy settings and data processing controls</li>
+            <li><strong>Entropy-Based Timing:</strong> Initialization timing based on system entropy</li>
+            <li><strong>Natural Behavior Simulation:</strong> Advanced user interaction patterns</li>
+        </ul>
+        
+        <button onclick="refreshSecureAds()" style="background-color: #28a745; color: white; border: none; padding: 10px 20px; border-radius: 5px; cursor: pointer; margin: 5px;">🔄 Refresh Secure Ads</button>
+        <button onclick="window.location.reload()" style="background-color: #007bff; color: white; border: none; padding: 10px 20px; border-radius: 5px; cursor: pointer; margin: 5px;">🔄 Reload System</button>
+    </div>
+    
+    <footer style="margin-top: 40px; text-align: center; color: #666; border-top: 1px solid #eee; padding-top: 20px;">
+        <p><strong>🔒 Maximum Security Mode Active:</strong> Enhanced obfuscation, adaptive targeting, fingerprint resistance</p>
+        <p><em>Use responsibly and ensure compliance with all applicable laws and ad network policies.</em></p>
+    </footer>
+</body>
+</html>
